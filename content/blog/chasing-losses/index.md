@@ -1,7 +1,7 @@
 +++
 title = "Spotting loss chasers in a week"
-date = 2026-01-01
-draft = true
+date = 2026-11-27
+draft = false
 +++
 
 Loss chasing is betting more, or longer, to win back what you lost. It's one of the earliest signs of problem gambling, and operators are expected to catch it.

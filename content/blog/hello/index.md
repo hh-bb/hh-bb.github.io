@@ -1,7 +1,7 @@
 +++
 title = "Starting a blog"
-date = 2026-01-01
-draft = true
+date = 2026-11-27
+draft = false
 +++
 
 I've been meaning to do this for a while.
@@ -16,4 +16,4 @@ Things I want to cover:
 - Player behaviour, because of the psychology background
 - The boring tooling that makes analysis repeatable
 
-Code for everything goes on [GitHub](https://github.com/hh-bb). First real post in a few days.
+Code for everything goes on [GitHub](https://github.com/hh-bb).

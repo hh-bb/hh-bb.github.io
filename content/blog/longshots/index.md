@@ -1,7 +1,7 @@
 +++
 title = "Bookmakers overcharge for longshots"
-date = 2026-01-01
-draft = true
+date = 2026-11-27
+draft = false
 +++
 
 If you bet on the favourite, the bookmaker takes a small cut. If you bet on the outsider, they take a much bigger one.
