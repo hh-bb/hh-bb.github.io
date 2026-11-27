@@ -1,0 +1,27 @@
+baseURL = "https://hh-bb.github.io/"
+theme = "hugo-bearblog"
+title = "Horacio Bonafina"
+author = "Horacio Bonafina"
+copyright = "Horacio Bonafina"
+languageCode = "en-US"
+enableRobotsTXT = true
+disableKinds = ["taxonomy"]
+ignoreErrors = ["error-disable-taxonomy"]
+
+[permalinks]
+  blog = "/:slug/"
+  tags = "/blog/:slug"
+
+[params]
+  description = "Data analysis notes. Betting markets, player behaviour, dashboards."
+  title = "Horacio Bonafina"
+  dateFormat = "2 Jan 2006"
+  hideMadeWithLine = true
+  enablePostNavigator = true
+
+[markup]
+  [markup.highlight]
+    style = "friendly"
+    codeFences = true
+  [markup.goldmark.renderer]
+    unsafe = true
