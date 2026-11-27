@@ -10,7 +10,7 @@ The usual approach is a list of red flags. I wanted to know which flags actually
 
 ## Setup
 
-2,000 synthetic players from [synthbet](/synthbet/), 10% of them chasers. Five markers per player:
+2,000 synthetic players from [synthbet](/fake-gamblers/), 10% of them chasers. Five markers per player:
 
 - **redeposit**: share of sessions with a second deposit
 - **escalation**: stake after a loss vs stake after a win
