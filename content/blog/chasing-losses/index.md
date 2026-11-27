@@ -1,6 +1,6 @@
 +++
 title = "Spotting loss chasers in a week"
-date = 2026-11-27
+date = 2026-11-27T14:00:00+04:00
 draft = false
 +++
 

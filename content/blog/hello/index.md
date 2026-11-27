@@ -1,6 +1,6 @@
 +++
 title = "Starting a blog"
-date = 2026-11-27
+date = 2026-11-27T11:00:00+04:00
 draft = false
 +++
 
