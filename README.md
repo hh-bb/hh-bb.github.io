@@ -7,4 +7,4 @@ git clone --recursive https://github.com/hh-bb/hh-bb.github.io
 hugo server -D
 ```
 
-New post: `hugo new blog/<slug>/index.md`, then `scripts/publish.sh content/blog/<slug>/index.md` when it's ready.
+New post: `hugo new blog/<slug>/index.md`. Give it a future date and it goes live that day: the deploy workflow rebuilds every morning, and Hugo skips posts dated in the future.

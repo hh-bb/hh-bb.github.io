@@ -1,7 +1,7 @@
 +++
 title = "The A/B test failed its first check"
-date = 2026-11-30T09:30:00+04:00
-draft = true
+date = 2026-12-10T08:45:00+04:00
+draft = false
 +++
 
 Cookie Cats is a public A/B test dataset: a mobile game moved its first paywall gate from level 30 to level 40 for half of new players. 90,189 of them.

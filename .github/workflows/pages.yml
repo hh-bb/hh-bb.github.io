@@ -3,6 +3,10 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  schedule:
+    # daily rebuild so posts dated in the future go live on their day (hugo skips future dates)
+    - cron: "17 5 * * *"
+
 
 permissions:
   contents: read

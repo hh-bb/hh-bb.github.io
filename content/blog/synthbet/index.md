@@ -1,6 +1,6 @@
 +++
 title = "Fake gamblers"
-date = 2026-11-27T13:00:00+04:00
+date = 2026-12-03T07:55:00+04:00
 draft = false
 +++
 

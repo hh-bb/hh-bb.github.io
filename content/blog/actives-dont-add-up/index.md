@@ -1,7 +1,7 @@
 +++
 title = "Actives don't add up"
-date = 2026-11-30T09:00:00+04:00
-draft = true
+date = 2026-12-08T08:05:00+04:00
+draft = false
 +++
 
 Casino players: 97. Sports players: 44. Total players: 124.
