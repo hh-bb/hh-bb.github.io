@@ -1,6 +1,6 @@
 +++
 title = "The A/B test failed its first check"
-date = 2026-12-10T08:45:00+04:00
+date = 2026-12-04T08:25:00+04:00
 draft = false
 +++
 
